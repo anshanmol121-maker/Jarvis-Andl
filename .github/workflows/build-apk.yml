@@ -25,7 +25,7 @@ jobs:
           gradle-version: '8.7'
 
       - name: Extract project
-        run: unzip -o Jarvis-Android-GitHub-Build.zip -d .
+       run: unzip -o Jarvis-Android-GitHub-Build-Fixed.zip -d .
 
       - name: Build APK
         run: gradle -p Jarvis assembleDebug
